@@ -1,0 +1,1 @@
+ipmi has a fairly straight forward but still unfamiliar UI which lead to a few hiccups otherwise my only issue was not treating it as if it were just a normal computer that I had to install an os on.
